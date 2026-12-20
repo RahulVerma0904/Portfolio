@@ -23,7 +23,7 @@ export function Skills() {
           subtitle="A balanced stack spanning frontend, backend, databases, developer tools, and core CS fundamentals."
         />
 
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {portfolioData.skillGroups.map((group, groupIdx) => {
             const Icon = iconMap[group.iconName];
             return (
@@ -37,16 +37,16 @@ export function Skills() {
                   delay: groupIdx * 0.06,
                   ease: "easeOut",
                 }}
-                className="portfolio-card group flex flex-col p-6"
+                className="portfolio-card group flex flex-col p-4 sm:p-5"
                 data-cursor-label={`${group.category} Stack`}
               >
                 {/* Header with icon rotate/bounce on card hover */}
-                <div className="flex items-center gap-3.5">
-                  <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-[var(--accent-primary)]/20 to-[var(--accent-secondary)]/20 text-accent-secondary transition-transform duration-300 group-hover:rotate-6 group-hover:scale-110">
-                    <Icon className="h-6 w-6" />
+                <div className="flex items-center gap-3">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[var(--accent-primary)]/20 to-[var(--accent-secondary)]/20 text-accent-secondary transition-transform duration-300 group-hover:rotate-6 group-hover:scale-110">
+                    <Icon className="h-5 w-5" />
                   </div>
                   <div>
-                    <h3 className="font-heading text-xl font-bold text-text-primary">
+                    <h3 className="font-heading text-lg font-bold text-text-primary">
                       {group.category}
                     </h3>
                     <p className="text-xs text-text-muted">{group.description}</p>
@@ -54,18 +54,18 @@ export function Skills() {
                 </div>
 
                 {/* Animated Progress Bars */}
-                <div className="mt-6 space-y-4">
+                <div className="mt-4 space-y-2.5">
                   {group.skills.map((skill, idx) => (
                     <div key={skill.name}>
-                      <div className="mb-1.5 flex items-center justify-between text-sm">
+                      <div className="mb-1 flex items-center justify-between text-xs">
                         <span className="font-medium text-text-primary">
                           {skill.name}
                         </span>
-                        <span className="text-xs font-medium text-text-muted">
+                        <span className="text-[11px] font-medium text-text-muted">
                           {skill.level}%
                         </span>
                       </div>
-                      <div className="h-2 w-full overflow-hidden rounded-full bg-bg-secondary">
+                      <div className="h-1.5 w-full overflow-hidden rounded-full bg-bg-secondary">
                         <motion.div
                           initial={{ width: 0 }}
                           whileInView={{ width: `${skill.level}%` }}
@@ -83,11 +83,11 @@ export function Skills() {
                 </div>
 
                 {/* Hover-lift Skill Chips */}
-                <div className="mt-6 flex flex-wrap gap-2 pt-2">
+                <div className="mt-4 flex flex-wrap gap-1.5 pt-1">
                   {group.skills.map((skill) => (
                     <span
                       key={`${group.id}-chip-${skill.name}`}
-                      className="rounded-lg border border-border-subtle bg-bg-secondary/70 px-2.5 py-1 text-xs font-medium text-text-muted transition-all duration-200 hover:-translate-y-0.5 hover:border-accent-primary/50 hover:text-text-primary"
+                      className="rounded-md border border-border-subtle bg-bg-secondary/70 px-2 py-0.5 text-[11px] font-medium text-text-muted transition-all duration-200 hover:-translate-y-0.5 hover:border-accent-primary/50 hover:text-text-primary"
                     >
                       {skill.name}
                     </span>
