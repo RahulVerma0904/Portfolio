@@ -228,20 +228,6 @@ export const portfolioData = {
       tags: ["React", "Node.js", "MongoDB"],
       status: "coming-soon",
     },
-    {
-      id: "project-2",
-      title: "Coming Soon — Project 02",
-      teaser: "RESTful API & authentication platform, in progress",
-      tags: ["Express", "MySQL", "Tailwind CSS"],
-      status: "coming-soon",
-    },
-    {
-      id: "project-3",
-      title: "Coming Soon — Project 03",
-      teaser: "Interactive developer productivity tool, in progress",
-      tags: ["React", "REST APIs", "Git"],
-      status: "coming-soon",
-    },
   ] as ProjectItem[],
 
   experience: {
