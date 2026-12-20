@@ -201,6 +201,23 @@ export const portfolioData = {
   projectsNote: "Exciting projects are in the works.",
   projects: [
     {
+      id: "hearth-brew",
+      title: "Hearth & Brew — Dine-In Ordering Platform",
+      teaser:
+        "Multi-tenant restaurant dine-in platform with QR table ordering, live Kitchen Display System (KDS), Staff POS & floor map, pay-at-table (Razorpay UPI/Card + split bill), and an admin console.",
+      tags: [
+        "Next.js 15",
+        "TypeScript",
+        "Supabase",
+        "Tailwind CSS",
+        "Zustand",
+        "TanStack Query",
+        "Framer Motion",
+      ],
+      status: "live",
+      githubUrl: "https://github.com/RahulVerma0904/Hearth-Brew",
+    },
+    {
       id: "project-1",
       title: "Coming Soon — Project 01",
       teaser: "Full-stack web app, in progress",
