@@ -217,7 +217,7 @@ export const portfolioData = {
         "Framer Motion",
       ],
       status: "live",
-      image: "/hearth-brew.png",
+      image: "/hearth-brew.jpg",
       githubUrl: "https://github.com/RahulVerma0904/Hearth-Brew",
       liveUrl: "https://hearth-brew.vercel.app",
     },
