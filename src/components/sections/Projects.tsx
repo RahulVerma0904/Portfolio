@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { Clock, ExternalLink, FolderGit2 } from "lucide-react";
 import { GitHubIcon } from "@/components/ui/BrandIcons";
@@ -35,9 +36,17 @@ export function Projects() {
                 className="portfolio-card flex flex-col justify-between p-6"
               >
                 <div>
-                  {/* Shimmer / Skeleton Preview Box */}
-                  <div className="shimmer-bar relative mb-5 flex h-40 w-full flex-col items-center justify-center rounded-2xl border border-border-subtle bg-bg-secondary/80 p-4">
-                    {isComingSoon ? (
+                  {/* Shimmer / Preview Box */}
+                  <div className="shimmer-bar relative mb-5 flex h-40 w-full flex-col items-center justify-center overflow-hidden rounded-2xl border border-border-subtle bg-bg-secondary/80 p-4">
+                    {project.image ? (
+                      <Image
+                        src={project.image}
+                        alt={project.title}
+                        fill
+                        sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                        className="object-cover object-top"
+                      />
+                    ) : isComingSoon ? (
                       <>
                         <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-accent-primary/15 text-accent-secondary">
                           <Clock className="h-5 w-5" />

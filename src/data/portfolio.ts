@@ -37,6 +37,8 @@ export interface ProjectItem {
   teaser: string;
   tags: string[];
   status: "coming-soon" | "live";
+  /** Optional preview image path under /public */
+  image?: string;
   /** Optional links for when you replace placeholders with real projects */
   githubUrl?: string;
   liveUrl?: string;
@@ -215,7 +217,9 @@ export const portfolioData = {
         "Framer Motion",
       ],
       status: "live",
+      image: "/hearth-brew.png",
       githubUrl: "https://github.com/RahulVerma0904/Hearth-Brew",
+      liveUrl: "https://hearth-brew.vercel.app",
     },
     {
       id: "project-1",
