@@ -223,7 +223,7 @@ export const portfolioData = {
     },
     {
       id: "project-1",
-      title: "Coming Soon — Project 01",
+      title: "Next Project Coming Soon",
       teaser: "Full-stack web app, in progress",
       tags: ["React", "Node.js", "MongoDB"],
       status: "coming-soon",
