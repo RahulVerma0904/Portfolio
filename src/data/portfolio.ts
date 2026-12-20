@@ -97,7 +97,6 @@ export const portfolioData = {
     { label: "Skills", href: "#skills" },
     { label: "Education", href: "#education" },
     { label: "Projects", href: "#projects" },
-    { label: "Experience", href: "#experience" },
     { label: "Contact", href: "#contact" },
   ],
 
