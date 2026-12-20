@@ -267,39 +267,33 @@ export function Contact() {
             )}
           </motion.div>
 
-          {/* Clickable Contact Cards */}
+          {/* Clickable Contact Icons (details hidden, direct path on click) */}
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.45, delay: 0.08, ease: "easeOut" }}
-            className="flex flex-col gap-3.5 lg:col-span-5"
+            className="portfolio-card flex flex-col items-center justify-center p-6 sm:p-8 lg:col-span-5"
           >
-            {contactCards.map((card) => {
-              const Icon = card.icon;
-              return (
-                <a
-                  key={card.label}
-                  href={card.href}
-                  target={card.external ? "_blank" : undefined}
-                  rel={card.external ? "noopener noreferrer" : undefined}
-                  data-cursor-label={card.cursorLabel}
-                  className="portfolio-card group flex items-center gap-4 p-4"
-                >
-                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[var(--accent-primary)]/20 to-[var(--accent-secondary)]/20 text-accent-secondary transition-transform duration-200 group-hover:scale-110">
-                    <Icon className="h-5 w-5" />
-                  </div>
-                  <div className="min-w-0">
-                    <p className="text-xs font-medium uppercase tracking-wider text-text-muted">
-                      {card.label}
-                    </p>
-                    <p className="truncate font-heading text-sm font-semibold text-text-primary sm:text-base">
-                      {card.value}
-                    </p>
-                  </div>
-                </a>
-              );
-            })}
+            <div className="grid w-full max-w-xs grid-cols-3 gap-4 sm:grid-cols-4 lg:grid-cols-3">
+              {contactCards.map((card) => {
+                const Icon = card.icon;
+                return (
+                  <a
+                    key={card.label}
+                    href={card.href}
+                    target={card.external ? "_blank" : undefined}
+                    rel={card.external ? "noopener noreferrer" : undefined}
+                    aria-label={card.label}
+                    title={card.label}
+                    data-cursor-label={card.cursorLabel}
+                    className="group flex aspect-square items-center justify-center rounded-2xl border border-border-subtle bg-bg-secondary/70 text-accent-secondary transition-all duration-200 hover:-translate-y-1 hover:border-accent-primary/60 hover:bg-accent-primary/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-primary"
+                  >
+                    <Icon className="h-6 w-6 transition-transform duration-200 group-hover:scale-110" />
+                  </a>
+                );
+              })}
+            </div>
           </motion.div>
         </div>
       </div>
