@@ -10,7 +10,7 @@ export const personal = {
   heroHighlight:
     "1st Place · BD 5,000 · BisB Islamic Investment Hackathon (Tarakum)",
   stats: [
-    { label: "Projects", value: 8 },
+    { label: "Projects", value: 9 },
     { label: "Skills", value: 11 },
     { label: "Services", value: 5 },
     { label: "Certificates", value: 16 },

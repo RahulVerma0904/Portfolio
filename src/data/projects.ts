@@ -111,4 +111,16 @@ export const projects: Project[] = [
     techStack: ["CAD", "Embedded C", "Electronics", "Mechanical Design"],
     role: "Lead Builder",
   },
+  {
+    id: "smart-restaurant-ordering",
+    number: 9,
+    title: "Autonomous Restaurant Ordering System",
+    category: "Full-Stack & AI Automation",
+    badge: "Self-Service",
+    coverImage: "/restaurant-ordering.jpg",
+    description:
+      "An advanced self-service restaurant ordering platform where customers can browse the menu and place orders directly through intelligent software — completely eliminating the need for staff to manually take orders.",
+    techStack: ["Next.js", "TypeScript", "AI Automation", "Real-Time Kitchen Sync"],
+    role: "Lead Developer",
+  },
 ];

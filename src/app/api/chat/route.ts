@@ -28,6 +28,7 @@ Projects:
 - Computer Vision Projects: Object detection, segmentation, tracking
 - Sumo X Competition: Combat robotics
 - Robonexus: Combat robotics
+- Autonomous Restaurant Ordering System: Advanced self-service restaurant software where customers can order anything directly without needing staff to take the order
 
 AI Automation Systems (built for Glam Moda):
 - WAZIR: Enterprise AI governance supervisor managing 8 specialist agents
@@ -70,7 +71,7 @@ export async function POST(request: NextRequest) {
 
     if (query.includes("project") || query.includes("work")) {
       response =
-        "Rahul has worked on 8 major projects including Tarakum (1st Place Islamic FinTech hackathon), an AMR Warehouse Robot (1st Place), and enterprise AI automation systems. Would you like to know more about a specific project?";
+        "Rahul has worked on 9 major projects including Tarakum (1st Place Islamic FinTech hackathon), an AMR Warehouse Robot (1st Place), an Autonomous Restaurant Ordering System, and enterprise AI automation systems. Would you like to know more about a specific project?";
     } else if (query.includes("skill") || query.includes("tech")) {
       response =
         "Rahul's technical skills span Python, C++, JavaScript, and SQL for languages; MQTT, Embedded Systems, and Automation for robotics; and OpenCV, TensorFlow, YOLO, and MindSpore for AI & Computer Vision.";
