@@ -9,7 +9,6 @@ import {
   Phone,
   Send,
 } from "lucide-react";
-import { GitHubIcon, InstagramIcon, LinkedInIcon, WhatsAppIcon } from "@/components/ui/BrandIcons";
 import { portfolioData } from "@/data/portfolio";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { RippleButton } from "@/components/ui/RippleButton";
@@ -103,44 +102,12 @@ export function Contact() {
       cursorLabel: "Call Rahul",
     },
     {
-      label: "WhatsApp",
-      value: `Message on WhatsApp (${contact.phone})`,
-      href: `https://wa.me/${contact.phone.replace(/\D/g, "")}`,
-      icon: WhatsAppIcon,
-      external: true,
-      cursorLabel: "Chat on WhatsApp",
-    },
-    {
       label: "Location",
       value: contact.location,
       href: "https://maps.google.com/?q=Lucknow,Uttar+Pradesh,India",
       icon: MapPin,
       external: true,
       cursorLabel: "View on Map",
-    },
-    {
-      label: "GitHub",
-      value: "github.com/RahulVerma0904",
-      href: contact.socials.github,
-      icon: GitHubIcon,
-      external: true,
-      cursorLabel: "Open GitHub",
-    },
-    {
-      label: "LinkedIn",
-      value: "Connect on LinkedIn",
-      href: contact.socials.linkedin,
-      icon: LinkedInIcon,
-      external: true,
-      cursorLabel: "Open LinkedIn",
-    },
-    {
-      label: "Instagram",
-      value: "@rahulverma_09",
-      href: contact.socials.instagram,
-      icon: InstagramIcon,
-      external: true,
-      cursorLabel: "Open Instagram",
     },
   ];
 
