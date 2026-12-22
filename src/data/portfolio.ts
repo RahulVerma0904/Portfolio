@@ -141,7 +141,6 @@ export const portfolioData = {
         { name: "Git", level: 80 },
         { name: "GitHub", level: 82 },
         { name: "VS Code", level: 90 },
-        { name: "Postman", level: 78 },
       ],
     },
     {
