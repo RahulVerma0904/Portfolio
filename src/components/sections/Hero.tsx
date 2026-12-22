@@ -113,12 +113,22 @@ export function Hero() {
           {personal.greeting}
         </motion.p>
 
-        <motion.h1
+        <motion.div
           variants={itemVariants}
-          className="mt-2 font-heading text-4xl font-bold tracking-tight text-text-primary sm:text-6xl lg:text-7xl"
+          className="mt-2 flex flex-wrap items-center gap-4"
         >
-          <span className="gradient-text">{personal.name}</span>
-        </motion.h1>
+          <h1 className="font-heading text-4xl font-bold tracking-tight text-text-primary sm:text-6xl lg:text-7xl">
+            <span className="gradient-text">{personal.name}</span>
+          </h1>
+
+          <div className="inline-flex items-center gap-2.5 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-2 text-sm font-semibold tracking-wide text-emerald-400 shadow-sm backdrop-blur-sm">
+            <span className="relative flex h-2.5 w-2.5">
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
+              <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-500" />
+            </span>
+            <span>Open to Work</span>
+          </div>
+        </motion.div>
 
         {/* Typing Role */}
         <motion.div variants={itemVariants} className="mt-4 min-h-[2.25rem]">
