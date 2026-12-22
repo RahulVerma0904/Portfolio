@@ -171,7 +171,7 @@ export function Hero() {
         <motion.div
           variants={itemVariants}
           className="lg:col-span-5"
-          data-cursor-label="developer.ts"
+          data-cursor-label="rahul.ts"
         >
           <div className="portfolio-card relative overflow-hidden rounded-2xl border border-border-subtle bg-[#0B1120]/90 shadow-2xl backdrop-blur-xl">
             {/* Window Header */}
@@ -182,7 +182,7 @@ export function Hero() {
                 <span className="h-3 w-3 rounded-full bg-emerald-400/80" />
               </div>
               <span className="font-mono text-xs text-text-muted">
-                developer.ts
+                rahul.ts
               </span>
               <span className="rounded-md border border-emerald-500/30 bg-emerald-500/10 px-2 py-0.5 font-mono text-[10px] font-semibold text-emerald-400">
                 Open to Work
@@ -193,7 +193,7 @@ export function Hero() {
             <pre className="overflow-x-auto p-5 font-mono text-xs leading-relaxed text-text-muted sm:text-sm">
               <code>
                 <span className="text-sky-400">const</span>{" "}
-                <span className="text-amber-300">developer</span>{" "}
+                <span className="text-amber-300">rahul</span>{" "}
                 <span className="text-text-muted">=</span> {"{"}
                 {"\n"}
                 {"  "}
