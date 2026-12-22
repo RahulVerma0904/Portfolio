@@ -81,22 +81,17 @@ body {
   outline-offset: 3px;
 }
 
-/* Custom Scrollbar */
+/* Hide Scrollbar (keep scrolling functional) */
+html,
+body {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
 ::-webkit-scrollbar {
-  width: 8px;
-}
-
-::-webkit-scrollbar-track {
-  background: var(--bg-primary);
-}
-
-::-webkit-scrollbar-thumb {
-  background: var(--border-subtle);
-  border-radius: 9999px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: var(--accent-secondary);
+  display: none;
+  width: 0;
+  height: 0;
 }
 
 /* ============================================================================
