@@ -92,86 +92,140 @@ export function Hero() {
         variants={containerVariants}
         initial="hidden"
         animate="visible"
-        className="relative z-10 mx-auto w-full max-w-[1200px] px-4 sm:px-6 lg:px-8"
+        className="relative z-10 mx-auto grid w-full max-w-[1200px] items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8"
       >
-        {/* Status Badge */}
-        <motion.div variants={itemVariants} className="mb-6 inline-flex">
-          <span className="inline-flex items-center gap-2.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-4 py-1.5 text-xs font-semibold tracking-wide text-emerald-400">
-            <span className="relative flex h-2.5 w-2.5">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
-              <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-500" />
+        {/* Left Column */}
+        <div className="lg:col-span-7">
+          {/* Status Badge */}
+          <motion.div variants={itemVariants} className="mb-6 inline-flex">
+            <span className="inline-flex items-center gap-2.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-4 py-1.5 text-xs font-semibold tracking-wide text-emerald-400">
+              <span className="relative flex h-2.5 w-2.5">
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
+                <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-500" />
+              </span>
+              {personal.statusBadge}
             </span>
-            {personal.statusBadge}
-          </span>
-        </motion.div>
+          </motion.div>
 
-        {/* Greeting & Name */}
-        <motion.p
-          variants={itemVariants}
-          className="text-base font-medium text-text-muted sm:text-lg"
-        >
-          {personal.greeting}
-        </motion.p>
-
-        <motion.div
-          variants={itemVariants}
-          className="mt-2 flex flex-wrap items-center gap-4"
-        >
-          <h1 className="font-heading text-4xl font-bold tracking-tight text-text-primary sm:text-6xl lg:text-7xl">
-            <span className="gradient-text">{personal.name}</span>
-          </h1>
-
-          <div className="inline-flex items-center gap-2.5 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-2 text-sm font-semibold tracking-wide text-emerald-400 shadow-sm backdrop-blur-sm">
-            <span className="relative flex h-2.5 w-2.5">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
-              <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-500" />
-            </span>
-            <span>Open to Work</span>
-          </div>
-        </motion.div>
-
-        {/* Typing Role */}
-        <motion.div variants={itemVariants} className="mt-4 min-h-[2.25rem]">
-          <TypingRole roles={personal.typingRoles} />
-        </motion.div>
-
-        {/* Short Pitch */}
-        <motion.p
-          variants={itemVariants}
-          className="mt-5 max-w-2xl text-base leading-relaxed text-text-muted sm:text-lg"
-        >
-          {personal.pitch}
-        </motion.p>
-
-        {/* Action Buttons */}
-        <motion.div
-          variants={itemVariants}
-          className="mt-8 flex flex-wrap items-center gap-4"
-        >
-          <RippleButton href="#contact" variant="primary" cursorLabel="Let's Talk!">
-            <span>Hire Me / Contact</span>
-            <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
-          </RippleButton>
-
-          <RippleButton
-            href={personal.resumeUrl}
-            download="Rahul-Kumar-Verma-Resume.pdf"
-            variant="secondary"
-            ariaLabel="Download Resume PDF"
-            cursorLabel="See Resume"
+          {/* Greeting & Name */}
+          <motion.p
+            variants={itemVariants}
+            className="text-base font-medium text-text-muted sm:text-lg"
           >
-            <Download className="h-4 w-4 transition-transform duration-200 group-hover:-translate-y-0.5" />
-            <span>Download Resume</span>
-          </RippleButton>
-        </motion.div>
+            {personal.greeting}
+          </motion.p>
 
-        {/* Social Icons */}
-        <motion.div variants={itemVariants} className="mt-10 flex items-center gap-4">
-          <span className="text-xs font-medium uppercase tracking-widest text-text-muted">
-            Connect
-          </span>
-          <div className="h-[1px] w-8 bg-border-subtle" />
-          <SocialIcons />
+          <motion.h1
+            variants={itemVariants}
+            className="mt-2 font-heading text-4xl font-bold tracking-tight text-text-primary sm:text-5xl xl:text-6xl"
+          >
+            <span className="gradient-text">{personal.name}</span>
+          </motion.h1>
+
+          {/* Typing Role */}
+          <motion.div variants={itemVariants} className="mt-4 min-h-[2.25rem]">
+            <TypingRole roles={personal.typingRoles} />
+          </motion.div>
+
+          {/* Short Pitch */}
+          <motion.p
+            variants={itemVariants}
+            className="mt-5 max-w-2xl text-base leading-relaxed text-text-muted sm:text-lg"
+          >
+            {personal.pitch}
+          </motion.p>
+
+          {/* Action Buttons */}
+          <motion.div
+            variants={itemVariants}
+            className="mt-8 flex flex-wrap items-center gap-4"
+          >
+            <RippleButton href="#contact" variant="primary" cursorLabel="Let's Talk!">
+              <span>Hire Me / Contact</span>
+              <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
+            </RippleButton>
+
+            <RippleButton
+              href={personal.resumeUrl}
+              download="Rahul-Kumar-Verma-Resume.pdf"
+              variant="secondary"
+              ariaLabel="Download Resume PDF"
+              cursorLabel="See Resume"
+            >
+              <Download className="h-4 w-4 transition-transform duration-200 group-hover:-translate-y-0.5" />
+              <span>Download Resume</span>
+            </RippleButton>
+          </motion.div>
+
+          {/* Social Icons */}
+          <motion.div variants={itemVariants} className="mt-10 flex items-center gap-4">
+            <span className="text-xs font-medium uppercase tracking-widest text-text-muted">
+              Connect
+            </span>
+            <div className="h-[1px] w-8 bg-border-subtle" />
+            <SocialIcons />
+          </motion.div>
+        </div>
+
+        {/* Right Column — Coding Box */}
+        <motion.div
+          variants={itemVariants}
+          className="lg:col-span-5"
+          data-cursor-label="developer.ts"
+        >
+          <div className="portfolio-card relative overflow-hidden rounded-2xl border border-border-subtle bg-[#0B1120]/90 shadow-2xl backdrop-blur-xl">
+            {/* Window Header */}
+            <div className="flex items-center justify-between border-b border-border-subtle bg-bg-secondary/60 px-4 py-3">
+              <div className="flex items-center gap-2">
+                <span className="h-3 w-3 rounded-full bg-rose-500/80" />
+                <span className="h-3 w-3 rounded-full bg-amber-400/80" />
+                <span className="h-3 w-3 rounded-full bg-emerald-400/80" />
+              </div>
+              <span className="font-mono text-xs text-text-muted">
+                developer.ts
+              </span>
+              <span className="rounded-md border border-emerald-500/30 bg-emerald-500/10 px-2 py-0.5 font-mono text-[10px] font-semibold text-emerald-400">
+                Open to Work
+              </span>
+            </div>
+
+            {/* Code Body */}
+            <pre className="overflow-x-auto p-5 font-mono text-xs leading-relaxed text-text-muted sm:text-sm">
+              <code>
+                <span className="text-sky-400">const</span>{" "}
+                <span className="text-amber-300">developer</span>{" "}
+                <span className="text-text-muted">=</span> {"{"}
+                {"\n"}
+                {"  "}
+                <span className="text-teal-300">name</span>:{" "}
+                <span className="text-emerald-300">&quot;{personal.name}&quot;</span>,
+                {"\n"}
+                {"  "}
+                <span className="text-teal-300">role</span>:{" "}
+                <span className="text-emerald-300">&quot;Full Stack Developer&quot;</span>,
+                {"\n"}
+                {"  "}
+                <span className="text-teal-300">location</span>:{" "}
+                <span className="text-emerald-300">&quot;Lucknow, India&quot;</span>,
+                {"\n"}
+                {"  "}
+                <span className="text-teal-300">stack</span>: [
+                <span className="text-emerald-300">&quot;React&quot;</span>,{" "}
+                <span className="text-emerald-300">&quot;Next.js&quot;</span>,{" "}
+                <span className="text-emerald-300">&quot;Node.js&quot;</span>],
+                {"\n"}
+                {"  "}
+                <span className="text-teal-300">status</span>:{" "}
+                <span className="text-emerald-300">&quot;Open to Work&quot;</span>,
+                {"\n"}
+                {"  "}
+                <span className="text-teal-300">hireable</span>:{" "}
+                <span className="text-sky-400">true</span>,
+                {"\n"}
+                {"}"};
+              </code>
+            </pre>
+          </div>
         </motion.div>
       </motion.div>
     </section>
