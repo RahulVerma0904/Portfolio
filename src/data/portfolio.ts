@@ -69,8 +69,6 @@ export const portfolioData = {
       quickFacts: [
         { label: "Education", value: "B.Tech CSE (BBD University)" },
         { label: "Location", value: "Lucknow, UP, India" },
-        { label: "Status", value: "4th Year (Final Year)" },
-        { label: "Goal", value: "Full Stack Internship" },
       ],
     },
   },
