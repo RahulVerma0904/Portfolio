@@ -174,21 +174,6 @@ export function Hero() {
           data-cursor-label="rahul.ts"
         >
           <div className="portfolio-card relative overflow-hidden rounded-2xl border border-border-subtle bg-[#0B1120]/90 shadow-2xl backdrop-blur-xl">
-            {/* Window Header */}
-            <div className="flex items-center justify-between border-b border-border-subtle bg-bg-secondary/60 px-4 py-3">
-              <div className="flex items-center gap-2">
-                <span className="h-3 w-3 rounded-full bg-rose-500/80" />
-                <span className="h-3 w-3 rounded-full bg-amber-400/80" />
-                <span className="h-3 w-3 rounded-full bg-emerald-400/80" />
-              </div>
-              <span className="font-mono text-xs text-text-muted">
-                rahul.ts
-              </span>
-              <span className="rounded-md border border-emerald-500/30 bg-emerald-500/10 px-2 py-0.5 font-mono text-[10px] font-semibold text-emerald-400">
-                Open to Work
-              </span>
-            </div>
-
             {/* Code Body */}
             <pre className="overflow-x-auto p-5 font-mono text-xs leading-relaxed text-text-muted sm:text-sm">
               <code>
