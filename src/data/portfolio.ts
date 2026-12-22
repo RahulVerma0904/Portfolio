@@ -109,7 +109,6 @@ export const portfolioData = {
         { name: "CSS", level: 85 },
         { name: "JavaScript", level: 82 },
         { name: "React", level: 78 },
-        { name: "Tailwind CSS", level: 85 },
       ],
     },
     {
