@@ -55,11 +55,10 @@ export function Navbar({ activeSection }: NavbarProps) {
         <a
           href="#hero"
           data-cursor-label="Back to Top"
-          className="font-heading text-lg font-bold tracking-tight text-text-primary transition-opacity hover:opacity-85"
+          aria-label={`${portfolioData.personal.name} Home`}
+          className="flex h-10 w-10 items-center justify-center rounded-full border border-border-subtle bg-bg-surface font-heading text-sm font-bold tracking-tight transition-all duration-200 hover:scale-105 hover:border-accent-secondary/70 hover:shadow-[0_0_16px_var(--accent-glow)]"
         >
-          <span className="gradient-text">&lt;</span>
-          {portfolioData.personal.initials}
-          <span className="gradient-text">/&gt;</span>
+          <span className="gradient-text">{portfolioData.personal.initials}</span>
         </a>
 
         {/* Desktop Links */}
