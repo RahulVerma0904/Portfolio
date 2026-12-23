@@ -7,7 +7,6 @@ import { useActiveSection } from "@/hooks/useActiveSection";
 import { ScrollProgress } from "@/components/ui/ScrollProgress";
 import { CustomCursorGlow } from "@/components/ui/CustomCursorGlow";
 import { ContextCursor } from "@/components/ui/ContextCursor";
-import { BackToTop } from "@/components/ui/BackToTop";
 import { ChatWidget } from "@/components/ui/ChatWidget";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
@@ -42,7 +41,6 @@ export default function Home() {
       </main>
 
       <Footer />
-      <BackToTop />
       <ChatWidget />
     </MotionConfig>
   );
